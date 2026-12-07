@@ -1,6 +1,6 @@
 
 const CONFIG = {
-  name: "KAYS VN🇻🇳",
+  name: "NGUYEN CHAU🇻🇳",
   bio: "Creator · Designer · Developer. Chào mừng đến với không gian của mình.",
   status: "Online",
   timezone: "Asia/Ho_Chi_Minh",          
@@ -51,7 +51,7 @@ const store = {
 const iconHTML = i => (i && /[\/.]/.test(i)) ? `<img src="${i}" alt="" loading="lazy">` : (ICONS[i] || ICONS.web);
 
 function render() {
-  document.title = `${CONFIG.name} | KAYS VN🇻🇳`;
+  document.title = `${CONFIG.name} | NGUYEN CHAU🇻🇳`;
   $("#name").textContent = CONFIG.name;
   $("#bio").textContent = CONFIG.bio;
   $("#statusText").textContent = CONFIG.status;
