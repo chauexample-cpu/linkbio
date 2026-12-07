@@ -51,7 +51,7 @@ const store = {
 const iconHTML = i => (i && /[\/.]/.test(i)) ? `<img src="${i}" alt="" loading="lazy">` : (ICONS[i] || ICONS.web);
 
 function render() {
-  document.title = `${CONFIG.name} | KAYS VN🇻🇳`;
+  document.title = `${CONFIG.name} | MING CHAU🇻🇳`;
   $("#name").textContent = CONFIG.name;
   $("#bio").textContent = CONFIG.bio;
   $("#statusText").textContent = CONFIG.status;
