@@ -12,8 +12,8 @@ const CONFIG = {
 
   // Nút tròn dưới phần giới thiệu
   socials: [
-    { icon: "facebook", label: "Facebook", url: "https://facebook.com/", color: "#1877f2" },
-    { icon: "tiktok",   label: "TikTok",   url: "https://tiktok.com/@",   color: "#ff2d55" },
+    { icon: "facebook", label: "Facebook", url: "https://facebook.com/Nguyenchau2607206", color: "#1877f2" },
+    { icon: "tiktok",   label: "TikTok",   url: "https://www.tiktok.com/@chau260720@",   color: "#ff2d55" },
     { icon: "youtube",  label: "YouTube",  url: "https://youtube.com/@",  color: "#ff0033" },
     { icon: "discord",  label: "Discord",  url: "https://discord.gg/",    color: "#5865f2" },
     { icon: "zalo",     label: "Zalo",     url: "https://zalo.me/",       color: "#0068ff" }
@@ -21,8 +21,8 @@ const CONFIG = {
 
   // Danh sách liên kết
   links: [
-    { icon: "facebook", title: "Facebook",  desc: "Theo dõi trang cá nhân",  url: "https://facebook.com/", color: "#1877f2", fx: "shine" },
-    { icon: "tiktok",   title: "TikTok",    desc: "Video ngắn mỗi ngày",     url: "https://tiktok.com/@",   color: "#ff2d55", fx: "pulse" },
+    { icon: "facebook", title: "Facebook",  desc: "Theo dõi trang cá nhân",  url: "https://facebook.com/Nguyenchau2607206", color: "#1877f2", fx: "shine" },
+    { icon: "tiktok",   title: "TikTok",    desc: "Video ngắn mỗi ngày",     url: "https://www.tiktok.com/@chau260720@",   color: "#ff2d55", fx: "pulse" },
     { icon: "youtube",  title: "YouTube",   desc: "Kênh video chính",        url: "https://youtube.com/@",  color: "#ff0033", fx: "float" },
     { icon: "discord",  title: "Discord",   desc: "Tham gia cộng đồng",      url: "https://discord.gg/",    color: "#5865f2", fx: "wave"  },
     { icon: "zalo",     title: "Zalo",      desc: "Nhắn tin trực tiếp",      url: "https://zalo.me/",       color: "#0068ff", fx: "pulse" },
