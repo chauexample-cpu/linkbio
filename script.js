@@ -1,6 +1,6 @@
 
 const CONFIG = {
-  name: "NGUYEN CHAU🇻🇳",
+  name: "NGUYEN CHAU",
   bio: "Creator · Designer · Developer. Chào mừng đến với không gian của mình.",
   status: "Online",
   timezone: "Asia/Ho_Chi_Minh",          
