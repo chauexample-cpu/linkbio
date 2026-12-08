@@ -16,7 +16,7 @@ const CONFIG = {
     { icon: "tiktok",   label: "TikTok",   url: "https://www.tiktok.com/@chau260720",   color: "#ff2d55" },
     { icon: "youtube",  label: "YouTube",  url: "https://youtube.com/@chauscript6651",  color: "#ff0033" },
     { icon: "discord",  label: "Discord",  url: "https://discord.gg/",    color: "#5865f2" },
-    { icon: "zalo",     label: "Zalo",     url: "https://zalo.me/",       color: "#0068ff" }
+    { icon: "zalo",     label: "Zalo",     url: "https://zalo.me/0854550876",       color: "#0068ff" }
   ],
 
   // Danh sách liên kết
@@ -25,7 +25,7 @@ const CONFIG = {
     { icon: "tiktok",   title: "TikTok",    desc: "Video ngắn mỗi ngày",     url: "https://www.tiktok.com/@chau260720",   color: "#ff2d55", fx: "pulse" },
     { icon: "youtube",  title: "YouTube",   desc: "Kênh video chính",        url: "https://youtube.com/@chauscript6651",  color: "#ff0033", fx: "float" },
     { icon: "discord",  title: "Discord",   desc: "Tham gia cộng đồng",      url: "https://discord.gg/",    color: "#5865f2", fx: "wave"  },
-    { icon: "zalo",     title: "Zalo",      desc: "Nhắn tin trực tiếp",      url: "https://zalo.me/",       color: "#0068ff", fx: "pulse" },
+    { icon: "zalo",     title: "Zalo",      desc: "Nhắn tin trực tiếp",      url: "https://zalo.me/0854550876",       color: "#0068ff", fx: "pulse" },
     { icon: "web",      title: "Website cá nhân", desc: "Portfolio & dự án", url: "https://example.com/",   color: "#8b5cf6", fx: "shine" }
   ]
 };
